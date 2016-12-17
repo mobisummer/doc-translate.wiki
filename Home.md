@@ -2,13 +2,13 @@ doc-translate 工程主要是整理的广告相关知识文档以及业界相关
 
 ## 重要站点及链接：
 
-- [IAB:](http://www.iab.com/).
-- [OpenRTB:](https://openrtb.github.io/OpenRTB/).
+- [IAB](http://www.iab.com/)
+- [OpenRTB](https://openrtb.github.io/OpenRTB/)
 
 ## 实用工具
-- [OpenRTB请求响应格式验证：](https://github.com/openrtb/openrtb2x/tree/2.0/openrtb-validator)
-- [OpenRTB Native Ad请求响应格式验证：](https://github.com/openrtb/openrtb2x/tree/2.0/native-validator)
-- [OpenRTB请求响应实例：](https://github.com/openrtb/examples)
+- [OpenRTB请求响应格式验证](https://github.com/openrtb/openrtb2x/tree/2.0/openrtb-validator)
+- [OpenRTB Native Ad请求响应格式验证](https://github.com/openrtb/openrtb2x/tree/2.0/native-validator)
+- [OpenRTB请求响应实例](https://github.com/openrtb/examples)
 
 ## 主要参考资料及链接：
 
